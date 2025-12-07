@@ -1,0 +1,166 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  /* Junkan Custom Colors */
+  --color-junkan-charcoal: #2C2C2C;
+  --color-junkan-beige: #eae4df;
+  --color-junkan-cyan: #06B6D4;
+  --color-junkan-orange: #F97316;
+  --color-junkan-slate: #475569;
+}
+
+:root {
+  --radius: 0.625rem;
+
+  /* Base Colors */
+  --background: #FFFFFF;
+  --foreground: #2C2C2C;
+  /* Junkan Charcoal */
+
+  --card: #FFFFFF;
+  --card-foreground: #2C2C2C;
+
+  --popover: #FFFFFF;
+  --popover-foreground: #2C2C2C;
+
+  --primary: #2C2C2C;
+  /* Junkan Charcoal */
+  --primary-foreground: #FFFFFF;
+
+  --secondary: #eae4df;
+  /* Junkan Warm Beige */
+  --secondary-foreground: #2C2C2C;
+
+  --muted: #F5F5F5;
+  --muted-foreground: #737373;
+
+  --accent: #06B6D4;
+  /* Junkan Cyan */
+  --accent-foreground: #FFFFFF;
+
+  --destructive: #EF4444;
+  --destructive-foreground: #FFFFFF;
+
+  --border: #D4D4D4;
+  --input: #D4D4D4;
+  --ring: #06B6D4;
+  /* Junkan Cyan */
+
+  --chart-1: #F97316;
+  /* Flow Orange */
+  --chart-2: #06B6D4;
+  /* Flow Cyan */
+  --chart-3: #475569;
+  /* Flow Slate */
+  --chart-4: #22C55E;
+  /* Success */
+  --chart-5: #E8DED5;
+  /* Warm Beige */
+
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #2C2C2C;
+  --sidebar-primary: #2C2C2C;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #E8DED5;
+  --sidebar-accent-foreground: #2C2C2C;
+  --sidebar-border: #D4D4D4;
+  --sidebar-ring: #06B6D4;
+}
+
+.dark {
+  --background: #2C2C2C;
+  /* Charcoal Background */
+  --foreground: #FFFFFF;
+
+  --card: #2C2C2C;
+  --card-foreground: #FFFFFF;
+
+  --popover: #2C2C2C;
+  --popover-foreground: #FFFFFF;
+
+  --primary: #FFFFFF;
+  --primary-foreground: #2C2C2C;
+
+  --secondary: #475569;
+  /* Flow Slate */
+  --secondary-foreground: #FFFFFF;
+
+  --muted: #404040;
+  --muted-foreground: #A3A3A3;
+
+  --accent: #06B6D4;
+  --accent-foreground: #FFFFFF;
+
+  --destructive: #7F1D1D;
+  --destructive-foreground: #FFFFFF;
+
+  --border: #404040;
+  --input: #404040;
+  --ring: #06B6D4;
+
+  --chart-1: #F97316;
+  --chart-2: #06B6D4;
+  --chart-3: #475569;
+  --chart-4: #22C55E;
+  --chart-5: #E8DED5;
+
+  --sidebar: #2C2C2C;
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: #06B6D4;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #404040;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: #404040;
+  --sidebar-ring: #06B6D4;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
